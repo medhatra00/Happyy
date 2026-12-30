@@ -53,7 +53,7 @@ margin:22px 0 8px}
     <input id="password" type="password" lang="ar" dir="rtl" inputmode="text" autocapitalize="off" autocomplete="off" placeholder="كلمة المرور">
     <br><button id="openBtn">افتحي المفاجأة ❤️</button>
     <p class="error" id="error" aria-live="polite"></p>
-    <p class="note">لو الكيبورد إنجليزي اكتبي كلمة السر: edmany</p>
+    
   </section>
 
   <section class="panel hidden fade" id="welcome">
@@ -94,7 +94,8 @@ const password=document.getElementById('password');
 const error=document.getElementById('error');
 const music=document.getElementById('music');
 function unlock(){
-  const entered = password.value.trim().normalize('NFC');\n  if(entered === 'إدماني' || entered.toLowerCase() === 'edmany' || entered.toLowerCase() === 'edmani'){
+  const entered = password.value.trim().normalize('NFC');
+  if(entered === 'إدماني'){
     lock.classList.add('hidden');
     welcome.classList.remove('hidden');
     music.play().catch(()=>{});
